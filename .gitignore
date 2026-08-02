@@ -1,0 +1,10 @@
+# Compiled files
+linked_lists
+*.o
+*.out
+*.exe
+
+# Debug and build directories
+build/
+debug/
+.vscode/*.log
